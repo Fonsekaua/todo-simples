@@ -1,10 +1,10 @@
-const input = document.getElementById("tarefa");
-const btn = document.getElementById("adicionar");
+const input = document.getElementById( "tarefa" );
+const btn = document.getElementById( "adicionar" );
+let test = 0;
+const pendentes = document.getElementById( "pendentes" );
+const realizadas = document.getElementById( "realizadas" );
 
-const pendentes = document.getElementById("pendentes");
-const realizadas = document.getElementById("realizadas");
-
-btn.addEventListener("click", criarTarefa);
+btn.addEventListener( "click" , criarTarefa);
 
 function criarTarefa(){
     const texto = input.value.trim();
@@ -18,12 +18,12 @@ function criarTarefa(){
         <button>Realizar</button>
     `;
 
-    const botao = li.querySelector("button");
+    const botao = li.querySelector( "button" );
 
-    botao.addEventListener("click", () => {
+    botao.addEventListener( "click" , () => {
         botao.remove();
 
-        li.classList.add("realizada");
+        li.classList.add( "realizada" );
 
         realizadas.appendChild(li);
     });
